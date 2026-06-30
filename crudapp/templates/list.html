@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>library management</title>
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% block content %}
+     <div class="container"></div>
+    <h2>Library Management</h2>
+    <a href="{%  url 'create' %}"><button class="add" >Add book</button></button></a><br><br><br>
+    <table>
+        <tr>
+            <th>ID</th>  
+            <th>Name</th>
+            <th>Mobile Name</th>
+            <th>Book Name</th>
+            <th>Author Name</th>
+            <th colspan="2">Actions</th>
+        </tr>
+        {% for book in book %} 
+        <tr>
+            <td>{{forloop.counter}}</td>
+            <td>{{book.name}}</td>
+            <td>{{book.mobile_number}}</td>
+            <td>{{book.book_name}}</td>
+            <td>{{book.author_name}}</td>
+            <td>
+                <a href="{% url 'update' book.id %}" class="edit-btn">Edit</a></td>
+               <td> <a href="{% url 'delete' book.id %}" class="del-btn">Delete</a>
+            </td>
+            
+        </tr>
+       
+        {% empty %}
+        <tr>
+            <td colspan="5">NO books list available</td>
+        </tr>
+    {% endfor %}
+
+    </table>
+
+    </div>
+    {% endblock %}
+</body>
+</html>
+
+
+

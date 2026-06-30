@@ -1,0 +1,182 @@
+/* list page */
+body{
+    font-family:arial,sans-serif;
+    background-color: white;
+}
+h2{
+    text-align: center;
+    padding-top: 5%;
+}
+.add{
+    margin-left: 5%;
+    padding: 10px;
+    background-color: rgb(197, 161, 233);
+    color: white;
+    width: 10%;
+    border: none;
+    border-radius: 3%;
+    font-size: 16px;
+    font-weight: bold;
+}
+table{
+    width:90%;
+    border-collapse: collapse; 
+    background-color: white;
+    border: 1px solid black;
+    margin: 30px auto;
+} 
+th{
+    background-color: rgb(197, 161, 233);
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid black;
+    font-size: px;
+    
+}
+td{
+    padding: 15px;
+    text-align: center;
+    border:1px solid black ;
+}
+.edit-btn{
+    width: 100px;
+    color: black;
+    padding: 10px 20px;
+    background-color: rgb(197, 161, 233);
+    border: none;
+    text-decoration: none;
+    font-size: 16px;
+    display:inline-block ;
+   
+}
+.del-btn{
+    width: 100px;
+     color: black;
+    padding: 10px 15px;
+    background-color: rgb(247, 11, 11) ;
+    border: none;
+    text-decoration: none;
+    font-family: 16px;
+    display: inline-block;
+}
+
+/* create page */
+
+.create{
+    font-family:arial,sans-serif;
+    background:linear-gradient(rgb(241, 240, 243),rgb(96, 65, 129));
+    min-height: 100vh;
+    
+
+ }
+ 
+ .add-create{
+    width: 300px;
+    background-color:white;
+    padding:50px;
+    margin: 50px auto;
+    border-radius: 10px;
+    border: 2px solid black;
+
+ }
+ .add-create h2{
+    text-align: center;
+    color: rgb(197, 161, 233);;
+
+
+ }
+ label{
+    font-weight: bold;
+
+ }
+ input{
+    width:100%;
+    padding:8px;
+    margin-top: 5px;
+    margin-bottom:10px ;
+    border:1px solid black
+ }
+ 
+ .btn{
+     display: block;
+   margin: auto;
+    width: 80%;
+    font-weight: bold;
+    padding:10px 20px;
+    color:white;
+    background-color:rgb(168, 104, 231);
+    font-size: 16px;
+    font-weight: bold;
+    border:none;
+    margin-top: 20px;
+
+ }
+ .view{
+    width: 40%;
+    padding:10px;
+    height: 5%;
+    background-color:rgb(168, 104, 231);
+    border: none;
+    text-decoration: none;
+    color: white;
+    margin-top: 30px;
+    display: inline-block;
+    text-align: center;
+    margin-left: 80px;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* delete */
+ .del{
+
+    background:linear-gradient(rgb(241, 240, 243),rgb(96, 65, 129));
+    padding-top: 5%;
+    height: 100vh;
+    
+}
+
+.add-delete h2{
+    padding-bottom: 10%;
+    text-align: center;
+    color: black;
+    
+} 
+.add-delete{
+    width: 800px;
+    background-color:white;
+    padding:50px;
+    margin: auto;
+    border-radius: 10px;
+    border: 2px solid black; 
+    
+} 
+p{
+    padding-left:30% ;
+    font-family: arial,sans-serif;
+} 
+ .delete{
+    margin-left:60% ;
+    padding: 10px 20px;
+    background-color: rgb(247, 11, 11);
+    border: none;
+    font-size: 16px;
+}  
+.cancel{
+   
+   padding: 10px 20px;
+   background-color:  rgb(197, 161, 233);
+   text-decoration: none; 
+   
+ } 
+.btn-group{
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+
+    
+} 
+ 

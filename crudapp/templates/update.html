@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>update</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body class="create">
+     {% block content %}            
+      <div class="add-create">
+    <form method="POST">
+        {% csrf_token %}
+    <input type="text" name="name" value="{{book.name}}" required placeholder="name"><br><br>
+    <input type="text" name="mobile_number" value="{{book.mobile_number}}" required placeholder="mobile_number"><br><br>
+    <input type="text" name="book_name" value="{{book.book_name}}" required placeholder="book_name"><br><br>
+    <input type="text" name="author_name" value="{{book.author_name}}" required placeholder="author_name"><br>
+    <button class="btn">Update</button>
+    </form>
+
+    {% endblock %}
+     </div>
+</body>
+</html>

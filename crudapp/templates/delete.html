@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>delete</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body class="del">
+
+ <div class="add-delete">
+<form method="POST">
+
+    {% csrf_token %}
+    <h2 >Delete book list</h2>
+    <p>Are you sure you want to delete <b>{{book.name}}</b> ?</p>
+    <div class="btn-group">
+    
+    <button type="submit" class="delete">Delete</button>
+    <a href="{% url 'list' %}" class="cancel">Cancel</a>
+    
+
+</form>
+</div>
+</body>
+</html>
